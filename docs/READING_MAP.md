@@ -85,17 +85,17 @@
 - ✅ After step 7: "I know implementation best practices"
 
 **When Designing New Service**:
-1. Read [SPEC_TEMPLATE.md](#) Sections 1-2
+1. Read [SPEC_TEMPLATE.md](../ks/SPEC_TEMPLATE.md) Sections 1-2
 2. Copy template → customize Sections 3-6
-3. Reference [ks/services/YOUR_LANGUAGE/README.md](#)
+3. Reference [ks/services/YOUR_LANGUAGE/README.md](../ks/services/)
 4. Generate OpenAPI from template
-5. Review [docs/security/sdd-security.md](#) for security decisions
+5. Review [docs/security/sdd-security.md](./security/sdd-security.md) for security decisions
 
 **When Stuck**:
-- Spec format → [SPEC_TEMPLATE.md](#)
-- Specific language → [ks/services/node/README.md](#) (or java/python)
-- OpenAPI → Search [examples/orders-migration/spec/](#) or [OpenAPI 3.1 Official](https://spec.openapis.org/)
-- Security → [docs/security/sdd-security.md](#)
+- Spec format → [SPEC_TEMPLATE.md](../ks/SPEC_TEMPLATE.md)
+- Specific language → [ks/services/node/README.md](../ks/services/node/README.md) (or java/python)
+- OpenAPI → Search [examples/orders-migration/spec/](../examples/orders-migration/spec/) or [OpenAPI 3.1 Official](https://spec.openapis.org/)
+- Security → [docs/security/sdd-security.md](./security/sdd-security.md)
 
 ---
 
@@ -117,7 +117,7 @@
 
 | # | Document | Time | Purpose |
 |---|----------|------|---------|
-| 1 | [docs/security/sdd-security.md](#) | 1h | Security patterns in SDD |
+| 1 | [docs/security/sdd-security.md](./security/sdd-security.md) | 1h | Security patterns in SDD |
 | 2 | [docs/migration/sdd-migration-guide.md](#) | 1h | How to migrate legacy services |
 | 3 | [docs/fundamentals/sdd-adoption-strategy.md](#) | 1h | Organizational adoption strategy |
 | 4 | [ks/SPEC_TEMPLATE.md](#) Sections 3-6 | 1.5h | Mandatory fields (architecture, security, testing) |
@@ -222,21 +222,21 @@
 
 | # | Document | Time | Purpose |
 |---|----------|------|---------|
-| 1 | [docs/fundamentals/](#) (all 5 files) | 2.5h | Foundation |
-| 2 | [docs/security/](#) (all 5 files) | 2.5h | Security deep-dive |
-| 3 | [docs/ai-ides/](#) (all guide files) | 2h | AI IDE integration patterns |
-| 4 | [docs/coding-practices/](#) (all files) | 1.5h | Coding standards |
-| 5 | [docs/advanced/](#) (both files) | 2h | Advanced patterns (Prompts library, RAG, MCP agents) |
-| 6 | [docs/migration/](#) (all files) | 2h | Migration patterns |
-| 7 | [docs/tools/](#) (all files) | 1.5h | Tooling ecosystem |
-| 8 | [ks/SPEC_TEMPLATE.md](#) | 1.5h | Master template analysis |
-| 9 | [examples/orders-migration/](#) (all files) | 3h | Practical case study |
-| 10 | [docs/references.md](#) | 1h | External references |
+| 1 | [docs/fundamentals/](./fundamentals/) (all 5 files) | 2.5h | Foundation |
+| 2 | [docs/security/](./security/) (all 5 files) | 2.5h | Security deep-dive |
+| 3 | [docs/ai-ides/](./ai-ides/) (all guide files) | 2h | AI IDE integration patterns |
+| 4 | [docs/coding-practices/](./coding-practices/) (all files) | 1.5h | Coding standards |
+| 5 | [docs/advanced/](./advanced/) (both files) | 2h | Advanced patterns (Prompts library, RAG, MCP agents) |
+| 6 | [docs/migration/](./migration/) (all files) | 2h | Migration patterns |
+| 7 | [docs/tools/](./tools/) (all files) | 1.5h | Tooling ecosystem |
+| 8 | [ks/SPEC_TEMPLATE.md](../ks/SPEC_TEMPLATE.md) | 1.5h | Master template analysis |
+| 9 | [examples/orders-migration/](../examples/orders-migration/) (all files) | 3h | Practical case study |
+| 10 | [docs/references.md](./references.md) | 1h | External references |
 
 **Deep Dives** (Optional):
-- Pattern comparison: [REST](./ks/specs/) vs [Async](./ks/specs/) vs [GraphQL](./ks/specs/) vs [gRPC](./ks/specs/)
-- Tool analysis: [kiro-overview.md](#), [spec-kit-overview.md](#), [tessl-overview.md](#)
-- Research: [ai-risks-and-sdd-mitigation.md](#) + implement new mitigations
+- Pattern comparison: [REST](../ks/specs/) vs [Async](../ks/specs/) vs [GraphQL](../ks/specs/) vs [gRPC](../ks/specs/)
+- Tool analysis: [kiro-overview.md](./tools/kiro-overview.md), [spec-kit-overview.md](./tools/spec-kit-overview.md), [tessl-overview.md](./tools/tessl-overview.md)
+- Research: [ai-risks-and-sdd-mitigation.md](./security/ai-risks-and-sdd-mitigation.md) + implement new mitigations
 
 **Contribution Ideas**:
 - 📝 Add new pattern (gRPC, GraphQL detailed guide)

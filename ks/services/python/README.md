@@ -223,7 +223,7 @@ class [Domain]Repository:
     
     async def create(self, data: dict) -> [Domain]:
         """Insert into database"""
-        obj = [Domain](**data)
+        obj = Domain(**data)
         self.session.add(obj)
         await self.session.commit()
         return obj
@@ -279,7 +279,7 @@ from datetime import datetime
 
 Base = declarative_base()
 
-class [Domain](Base):
+class Domain(Base):
     __tablename__ = "[domains]"
     
     id = Column(UUID, primary_key=True)

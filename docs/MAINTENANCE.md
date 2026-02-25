@@ -238,14 +238,14 @@
    Example: PHP 5.6 no longer supported (EOL 2018)
    ```markdown
    ⚠️ **DEPRECATED (Feb 2026)**: PHP versions below 8.1 are no longer supported.
-      Migrate to PHP 8.1+ using [migration-guide.md](#).
+      Migrate to PHP 8.1+ using [sdd-migration-guide.md](./migration/sdd-migration-guide.md).
    ```
 
 2. **Better alternative available**
    Example: Async/await (newer) vs Promises (old)
    ```markdown
    ℹ️ **LEGACY PATTERN**: While callbacks still work, modern code uses async/await.
-      See [async-guide.md](#) for updated pattern.
+      See the async/await guide for the updated pattern.
    ```
 
 3. **Security vulnerability**
@@ -253,7 +253,7 @@
    ```markdown
    🔴 **SECURITY ALERT (Do Not Use)**: HS256 with weak secrets.
       Migrate to RS256 (asymmetric) or ECDSA immediately.
-      See [security-sdd.md](Section 5)#authenticated).
+      See [security/sdd-security.md](./security/sdd-security.md) (Section 5).
    ```
 
 **How to Mark**:
@@ -291,8 +291,8 @@ Content here...
 
 ## References
 
-- [Related doc](../path/to/related.md)
-- [External reference](https://example.com)
+- Related doc: ../path/to/related.md
+- External reference: https://example.com
 
 ---
 
@@ -323,25 +323,25 @@ Content here...
 **Format**: Relative paths + markdown link syntax
 
 ```markdown
-❌ WRONG: [ks/SPEC_TEMPLATE.md](file:///ks/SPEC_TEMPLATE.md)
-❌ WRONG: [concepts](/docs/fundamentals/concepts.md)
+❌ WRONG: ks/SPEC_TEMPLATE.md (file:///ks/SPEC_TEMPLATE.md)
+❌ WRONG: concepts (/docs/fundamentals/concepts.md)
 ❌ WRONG: /docs/fundamentals/concepts.md
 ✅ CORRECT: [ks/SPEC_TEMPLATE.md](../ks/SPEC_TEMPLATE.md)
-✅ CORRECT: [concepts](./concepts.md)
-✅ CORRECT: [ordered migration](../migration/sdd-migration-guide.md)
+✅ CORRECT: [concepts](./fundamentals/concepts.md)
+✅ CORRECT: [ordered migration](./migration/sdd-migration-guide.md)
 ```
 
 **From**: `docs/ai-ides/github-copilot-sdd-guide.md`  
 **To**: `ks/SPEC_TEMPLATE.md`  
-**Use**: `[ks/SPEC_TEMPLATE.md](../../ks/SPEC_TEMPLATE.md)`
+**Use**: `ks/SPEC_TEMPLATE.md => ../../ks/SPEC_TEMPLATE.md`
 
 ### External Links
 
 **Format**: Full URLs with https
 
 ```markdown
-❌ WRONG: [OpenAPI](spec.openapis.org)
-❌ WRONG: [types](typescriptlang.org/docs)
+❌ WRONG: OpenAPI (spec.openapis.org)
+❌ WRONG: types (typescriptlang.org/docs)
 ✅ CORRECT: [OpenAPI 3.1 Spec](https://spec.openapis.org/oas/v3.1.0)
 ✅ CORRECT: [TypeScript Docs](https://www.typescriptlang.org/docs/)
 ```
@@ -498,7 +498,7 @@ const privateKey = fs.readFileSync('private.pem', 'utf8');
 jwt.sign(payload, privateKey, { algorithm: 'RS256' });
 ```
 ```
-See [sdd-security.md](Section 5.3) for details.
+See [security/sdd-security.md](./security/sdd-security.md) (Section 5.3) for details.
 ```
 ```
 

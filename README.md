@@ -22,7 +22,7 @@ Esta metodologia ganha poder exponencial quando combinada com IA. Ferramentas co
 - **Gerar código** (implementações, clientes, testes) a partir da spec
 - **Criar documentação** e exemplos automaticamente
 
-Veja o guia completo em [AI-Enhanced SDD](docs/ai-enhanced-sdd.md).
+Veja o guia completo em [AI-Enhanced SDD](docs/ai-ides/ai-enhanced-sdd.md).
 
 ### Por que SDD na era da IA generativa?
 
@@ -245,8 +245,8 @@ A documentação detalhada pode ser encontrada na pasta `docs/`. Veja o [índice
 - **[Design-First API Development](https://apisyouwonthate.com/blog/api-design-first-vs-code-first)**: APIs You Won't Hate - comparação detalhada
 - **[Contract-Driven Development](https://martinfowler.com/bliki/ContractTest.html)**: Martin Fowler sobre testes de contrato
 - **[Specification by Example](https://gojko.net/books/specification-by-example/)**: Livro de Gojko Adzic sobre especificações executáveis
- - **[Kiro: IDE Agentic para SDD](docs/kiro-overview.md)**: Visão geral do Kiro e relação com Spec-Driven Development
- - **[Tessl: Plataforma AI-Native orientada a Especificações](docs/tessl-overview.md)**: Visão geral do Tessl e sua abordagem spec-driven
+ - **[Kiro: IDE Agentic para SDD](docs/tools/kiro-overview.md)**: Visão geral do Kiro e relação com Spec-Driven Development
+ - **[Tessl: Plataforma AI-Native orientada a Especificações](docs/tools/tessl-overview.md)**: Visão geral do Tessl e sua abordagem spec-driven
 
 ### Especificações e Padrões
 

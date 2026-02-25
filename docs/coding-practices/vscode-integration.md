@@ -4,7 +4,7 @@
 
 Este guia mostra como configurar **VS Code** para trabalhar com **RAG**, **MCP** e **Agents** no contexto de Spec-Driven Development, transformando seu editor em um ambiente poderoso de desenvolvimento assistido por IA.
 
-> **Pré-requisito**: Leia [RAG, MCP e Agents](rag-mcp-agents.md) para entender os conceitos fundamentais.
+> **Pré-requisito**: Leia [RAG, MCP e Agents](../advanced/rag-mcp-agents.md) para entender os conceitos fundamentais.
 
 ---
 

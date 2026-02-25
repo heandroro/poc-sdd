@@ -636,6 +636,6 @@ Escolha um caso de uso similar ao seu contexto e:
 5. Compartilhe aprendizados com o time
 
 **Recursos Adicionais**:
-- [Biblioteca de Prompts](prompts-library.md)
+- [Biblioteca de Prompts](../advanced/prompts-library.md)
 - [AI-Enhanced SDD](../ai-ides/ai-enhanced-sdd.md)
 - [Workflow Detalhado](workflow.md)
