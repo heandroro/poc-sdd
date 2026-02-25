@@ -49,7 +49,7 @@ CMD ["node", "server.js"]
 
 ```dockerfile
 # ✅ Dockerfile BOM
-FROM node:18-alpine AS builder
+FROM node:20-alpine AS builder
 
 WORKDIR /app
 
@@ -67,7 +67,7 @@ COPY specs/ ./specs/
 RUN npm run build
 
 # Stage final
-FROM node:18-alpine
+FROM node:20-alpine
 
 # Non-root user
 RUN addgroup -g 1001 -S nodejs && \
@@ -116,13 +116,13 @@ FROM node:16             # Versão antiga, sem patches
 
 ```dockerfile
 # Alpine: menor e mais segura
-FROM node:18-alpine
+FROM node:20-alpine
 
 # Distroless: apenas runtime, sem shell
-FROM gcr.io/distroless/nodejs18-debian11
+FROM gcr.io/distroless/nodejs20-debian11
 
 # Versão específica com digest
-FROM node:18.19.0-alpine3.19@sha256:...
+FROM node:20.20.0-alpine3.20@sha256:...
 ```
 
 #### Comparação de Imagens Base
