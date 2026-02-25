@@ -56,7 +56,7 @@
    - Answer: "Is this doc still accurate?"
    
 2. Update (2-3 days)
-   - Fix: version numbers (Node 18→20, OpenAPI 3.0→3.1, etc)
+   - Fix: version numbers (Node 18→20, OpenAPI 3.1, etc)
    - Fix: links (internal, external)
    - Fix: examples (still work?)
    - Add: new tools/frameworks if emerged
@@ -342,7 +342,7 @@ Content here...
 ```markdown
 ❌ WRONG: [OpenAPI](spec.openapis.org)
 ❌ WRONG: [types](typescriptlang.org/docs)
-✅ CORRECT: [OpenAPI 3.0 Spec](https://spec.openapis.org/oas/v3.0.3)
+✅ CORRECT: [OpenAPI 3.1 Spec](https://spec.openapis.org/oas/v3.1.0)
 ✅ CORRECT: [TypeScript Docs](https://www.typescriptlang.org/docs/)
 ```
 

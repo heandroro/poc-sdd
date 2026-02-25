@@ -14,7 +14,7 @@ Each example demonstrates:
 
 ### 1. REST (Synchronous HTTP) — `01-rest-orders-api.yaml`
 
-**Format**: OpenAPI 3.0  
+**Format**: OpenAPI 3.1  
 **Use when**: Traditional client-server, request-response, CRUD operations
 
 **Characteristics**:

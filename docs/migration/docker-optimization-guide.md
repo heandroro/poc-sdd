@@ -379,7 +379,7 @@ CMD ["node", "server.js"]
 #### ✅ Bom: Cache Otimizado
 
 ```dockerfile
-FROM node:18-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
@@ -766,7 +766,7 @@ ENV PATH=/root/.local/bin:$PATH
 ### 4.3. Remover Arquivos Desnecessários
 
 ```dockerfile
-FROM node:18-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
@@ -809,7 +809,7 @@ export DOCKER_BUILDKIT=1
 ```dockerfile
 # syntax=docker/dockerfile:1.4
 
-FROM node:18-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
@@ -894,7 +894,7 @@ CMD ["./app"]
 ```dockerfile
 # syntax=docker/dockerfile:1.4
 
-FROM node:18-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
@@ -1075,7 +1075,7 @@ chmod +x .git/hooks/pre-commit
 # ============================================
 # Stage 1: Dependencies
 # ============================================
-FROM node:18-alpine AS deps
+FROM node:20-alpine AS deps
 
 WORKDIR /app
 
@@ -1088,7 +1088,7 @@ RUN --mount=type=cache,target=/root/.npm \
 # ============================================
 # Stage 2: Builder
 # ============================================
-FROM node:18-alpine AS builder
+FROM node:20-alpine AS builder
 
 WORKDIR /app
 
@@ -1106,7 +1106,7 @@ RUN npm run build && \
 # ============================================
 # Stage 3: Runtime
 # ============================================
-FROM node:18-alpine
+FROM node:20-alpine
 
 RUN apk add --no-cache tini && \
     addgroup -g 1001 -S nodejs && \

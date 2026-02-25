@@ -377,26 +377,11 @@ Quando MVP está completo + deployado, roadmap é:
 ## 6. Referências Úteis
 
 ### Dentro Deste Repo:
-- [SPEC.md](./SPEC.md) — Ground truth (este exemplo)
-- [spec/orders-openapi.yaml](./spec/orders-openapi.yaml) — Contrato formal
-- [/ks/SPEC_TEMPLATE.md](/ks/SPEC_TEMPLATE.md) — Master template (agnóstico)
-- [/ks/services/node/README.md](/ks/services/node/README.md) — Node.js template
-- [/docs/fundamentals/workflow.md](/docs/fundamentals/workflow.md) — SDD workflow
-- [/docs/security/sdd-security.md](/docs/security/sdd-security.md) — Security-by-spec
 
 ### SDD Concepts:
-- [OpenAPI 3.0 Specification](https://spec.openapis.org/oas/v3.0.3)
-- [Express.js Guide](https://expressjs.com/en/guide/routing.html)
-- [TypeScript Best Practices](https://www.typescriptlang.org/docs/handbook/2/types-from-types.html)
-- [Jest Testing Guide](https://jestjs.io/docs/getting-started)
-- [Pact Contract Testing](https://docs.pact.foundation/)
 
 ### Debugging:
-- `docker-compose logs -f app` — Real-time app logs
-- `docker-compose logs -f postgres` — DB logs
-- VS Code debugger + breakpoints (configurar depois)
 
----
 
 ## 7. Support & Questions
 
@@ -408,12 +393,10 @@ Quando MVP está completo + deployado, roadmap é:
 4. Usar IA (Copilot, Claude) com contexto de erro
 
 **Comunidade**:
-- [Node.js Discord](https://discord.gg/nodejs)
-- [TypeScript Discord](https://discord.gg/typescript)
-- [Express.js GitHub Issues](https://github.com/expressjs/express/issues)
 
----
 
 **Last Updated**: 2026-02-25  
 **Example Version**: 1.0.0  
 **SDD Status**: ✅ Approved & Ready to Implement
+ [OpenAPI 3.1 Specification](https://spec.openapis.org/oas/v3.1.0)
+

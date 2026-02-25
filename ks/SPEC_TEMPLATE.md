@@ -140,7 +140,7 @@ user:
 
 | Caso de Uso | Formato Recomendado | Razão |
 |-------------|-------------------|-------|
-| **REST API** (HTTP, CRUD) | ✅ OpenAPI 3.0+ | Padrão emergente, tooling maduro, SDKs gerados |
+| **REST API** (HTTP, CRUD) | ✅ OpenAPI 3.1+ | Padrão emergente, tooling maduro, SDKs gerados |
 | **Event-driven** (pub/sub, Kafka, RabbitMQ) | ✅ AsyncAPI 2.6+ | Descreve canais, payloads, protocols, delivery guarantees |
 | **Query/Mutation graphs** | ✅ GraphQL Schema | Descreve graph, fields, types, resolvers |
 | **RPC services** (baixa latência, typed) | ✅ gRPC/Protobuf 3 | Binary, strongly typed, high performance, streaming |
@@ -287,7 +287,7 @@ Agora que spec é contrato:
 
 Por Formato:
 
-- **OpenAPI 3.0**: https://spec.openapis.org/oas/v3.0.3
+- **OpenAPI 3.1**: https://spec.openapis.org/oas/v3.1.0
 - **AsyncAPI 2.6**: https://www.asyncapi.com/docs/specifications/v2.6.0
 - **GraphQL Spec**: https://spec.graphql.org/
 - **gRPC Protocol Buffers**: https://developers.google.com/protocol-buffers

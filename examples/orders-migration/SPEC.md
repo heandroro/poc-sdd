@@ -5,7 +5,7 @@
 ### Objetivo
 
 Migrar API de pedidos de **PHP legado** (sem documentação, sem testes) para **Node.js + Express** com:
-- Documentação formal (OpenAPI 3.0)
+- Documentação formal (OpenAPI 3.1)
 - Segurança integrada (JWT authentication)
 - Testes automatizados (unit, integration, contract)
 - Arquitetura escalável (MVC layers)
@@ -198,7 +198,7 @@ orders-migration/
 │
 ├── spec/
 │   ├── SPEC.md                     # Este arquivo (ground truth)
-│   └── orders-openapi.yaml         # Contrato formal OpenAPI 3.0
+│   └── orders-openapi.yaml         # Contrato formal OpenAPI 3.1
 │
 ├── .github/
 │   └── workflows/
@@ -356,7 +356,7 @@ orders-migration/
 ### ✅ Checklist de Completude MVP
 
 - [ ] SPEC.md definido (este documento)
-- [ ] OpenAPI 3.0 YAML escrito (`spec/orders-openapi.yaml`)
+- [ ] OpenAPI 3.1 YAML escrito (`spec/orders-openapi.yaml`)
 - [ ] Scaffolding criado: `src/` com estrutura de pastas
 - [ ] Models TypeScript definidos (`src/models/`)
 - [ ] Controllers implementados (`src/controllers/`)
@@ -817,7 +817,7 @@ npm run lint:sast    # Run SAST security
 - [docs/ai-ides/ai-enhanced-sdd.md](/docs/ai-ides/ai-enhanced-sdd.md) — IA + SDD
 
 **Externos**:
-- [OpenAPI 3.0 Spec](https://spec.openapis.org/oas/v3.0.3)
+- [OpenAPI 3.1 Spec](https://spec.openapis.org/oas/v3.1.0)
 - [Express.js Docs](https://expressjs.com/)
 - [Jest Testing Framework](https://jestjs.io/)
 - [Pact Reference](https://docs.pact.foundation/)

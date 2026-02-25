@@ -154,7 +154,7 @@ A documentação detalhada pode ser encontrada na pasta `docs/`. Veja o [índice
   - [Java/Spring Boot 3.x](ks/services/java/README.md)
   - [Python/FastAPI async](ks/services/python/README.md)
 - **[ks/specs/](ks/specs/)**: Exemplos de especificações em múltiplos formatos
-  - [REST API - OpenAPI 3.0](ks/specs/01-rest-orders-api.yaml)
+  - [REST API - OpenAPI 3.1](ks/specs/01-rest-orders-api.yaml)
   - [Event-Driven - AsyncAPI 2.6](ks/specs/02-async-order-events.yaml)
   - [Query - GraphQL SDL](ks/specs/03-graphql-product-catalog.graphql)
   - [RPC - gRPC Proto3](ks/specs/04-grpc-payment-service.proto)
@@ -162,7 +162,7 @@ A documentação detalhada pode ser encontrada na pasta `docs/`. Veja o [índice
 #### 📦 Exemplo Completo (Spec-by-Design)
 - **[examples/orders-migration/](examples/orders-migration/)**
   - [SPEC.md](examples/orders-migration/SPEC.md): Especificação ground truth (5500+ linhas)
-  - [spec/orders-openapi.yaml](examples/orders-migration/spec/orders-openapi.yaml): Contrato OpenAPI 3.0
+  - [spec/orders-openapi.yaml](examples/orders-migration/spec/orders-openapi.yaml): Contrato OpenAPI 3.1
   - [HOW_TO_USE_SPEC.md](examples/orders-migration/HOW_TO_USE_SPEC.md): Guia de implementação com prompts de IA
   - [docker-compose.yml](examples/orders-migration/docker-compose.yml): Orquestração (PostrgreSQL + Node.js)
   - [scripts/init-db.sql](examples/orders-migration/scripts/init-db.sql): Schema do banco de dados
@@ -309,7 +309,7 @@ A documentação detalhada pode ser encontrada na pasta `docs/`. Veja o [índice
 
 ### Vídeos e Cursos
 
-- **[OpenAPI 3.0 Tutorial](https://www.youtube.com/watch?v=6kwmW_p_Tig)**: Tutorial completo no YouTube
+- **[OpenAPI 3.1 Tutorial](https://www.youtube.com/watch?v=6kwmW_p_Tig)**: Tutorial completo no YouTube
 - **[API Design Best Practices](https://www.youtube.com/watch?v=_YlYuNMTCc8)**: Palestra Google Cloud
 - **[Contract Testing with Pact](https://www.youtube.com/watch?v=h-79QmIV824)**: Workshop prático
 

@@ -133,7 +133,7 @@ server.setRequestHandler("tools/list", async () => {
     tools: [
       {
         name: "validate_spec",
-        description: "Valida especificação OpenAPI 3.0",
+        description: "Valida especificação OpenAPI 3.1",
         inputSchema: {
           type: "object",
           properties: {
@@ -628,7 +628,7 @@ export const sddAgent: Agent = {
     
     // Gerar spec com contexto
     return await this.llm.generate({
-      system: "Você é um especialista em OpenAPI 3.0",
+      system: "Você é um especialista em OpenAPI 3.1",
       context: similarSpecs,
       prompt: prompt
     });

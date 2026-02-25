@@ -37,7 +37,7 @@ Example of **Spec-By-Design (SDD)** in action:
 - Common pitfalls
 
 ### For API Contract
-👉 **Reference**: [spec/orders-openapi.yaml](./spec/orders-openapi.yaml) — OpenAPI 3.0 formal contract
+👉 **Reference**: [spec/orders-openapi.yaml](./spec/orders-openapi.yaml) — OpenAPI 3.1 formal contract
 
 **Covers**:
 - 3 REST endpoints (POST, GET, GET-list)
@@ -123,7 +123,7 @@ orders-migration/
 ├── README.md                 ← This file
 │
 ├── spec/
-│   └── orders-openapi.yaml   ← OpenAPI 3.0 contract (machine-readable)
+│   └── orders-openapi.yaml   ← OpenAPI 3.1 contract (machine-readable)
 │
 ├── docker-compose.yml        ← PostgreSQL + Node.js services
 ├── Dockerfile                ← (Will be generated)
@@ -460,7 +460,7 @@ const token = jwt.sign(
 - [/docs/security/sdd-security.md](/docs/security/sdd-security.md) — Security patterns
 
 ### External Links
-- [OpenAPI 3.0 Spec](https://spec.openapis.org/oas/v3.0.3)
+- [OpenAPI 3.1 Spec](https://spec.openapis.org/oas/v3.1.0)
 - [Express.js Documentation](https://expressjs.com/)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
 - [Jest Testing Framework](https://jestjs.io/)

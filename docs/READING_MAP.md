@@ -94,7 +94,7 @@
 **When Stuck**:
 - Spec format → [SPEC_TEMPLATE.md](#)
 - Specific language → [ks/services/node/README.md](#) (or java/python)
-- OpenAPI → Search [examples/orders-migration/spec/](#) or [OpenAPI 3.0 Official](https://spec.openapis.org/)
+- OpenAPI → Search [examples/orders-migration/spec/](#) or [OpenAPI 3.1 Official](https://spec.openapis.org/)
 - Security → [docs/security/sdd-security.md](#)
 
 ---
